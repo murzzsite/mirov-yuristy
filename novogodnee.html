@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex"><title>Новогодний комплект: пост, сторис и сообщения</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@700;800&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#fff;color:#1c1b20;font:17px/1.6 Inter,system-ui,sans-serif;overflow-wrap:anywhere}
+main{max-width:720px;margin:0 auto;padding:36px 20px 64px}
+h1{font-family:Manrope,serif;font-size:clamp(28px,7vw,42px);line-height:1.12;margin:0 0 14px;color:#1B3A34}
+section{border-top:3px solid #1B3A34;padding:22px 0 6px;margin-top:30px}
+h2{font-family:Manrope,serif;font-size:21px;line-height:1.3;margin:0} .where{margin:0 0 6px;color:#1B3A34;font-weight:700}
+pre{white-space:pre-wrap;font:inherit;margin:14px 0}
+li{margin:0 0 8px} ol,ul{padding-left:22px}
+button,.btn{display:inline-block;border:0;border-radius:10px;background:#1B3A34;color:#fff;font:600 15px Inter,system-ui,sans-serif;padding:11px 18px;cursor:pointer;text-decoration:none;margin:0 8px 8px 0}
+a{color:#1B3A34} .btn{color:#fff}
+img{display:block;max-width:100%;max-height:420px;border-radius:14px;margin:18px 0 10px}
+.note{background:#f6f5f8;border-radius:12px;padding:14px 16px;font-size:15.5px}
+a.home{display:inline-block;margin-top:36px}
+
+</style></head><body><main>
+<h1>Новогодний комплект: пост, 3 сторис и сообщения клиентам</h1><p>Без придуманных скидок и акций. Если решите дать скидку по сертификату, впишите размер и срок сами. График в праздники тоже проверьте и допишите.</p>
+<img src="img/team-1.jpg" alt="Команда компании «Миров»"><a class="btn" href="img/team-1.jpg" download>Скачать фото</a><section><p class="where">Пост в соцсети</p><h2>Разобрать документы до праздников</h2><pre>Конец года - удобное время достать отложенную папку: наследство, участок, долг по расписке, спорный договор.
+
+У многих таких вопросов есть сроки. Принять наследство по общему правилу можно в течение шести месяцев, поэтому «после праздников» иногда оказывается поздно.
+
+Юристы Миров, Симферополь, ул. Гагарина, 20А. +7 978 591-88-99</pre><button type="button" data-c>Скопировать</button></section><section><p class="where">Сторис 1</p><h2>Вопрос подписчикам</h2><pre>Какой юридический вопрос вы весь год откладывали?
+Стикер-опрос: «Наследство и имущество» / «Участок и документы»</pre><button type="button" data-c>Скопировать</button></section><section><p class="where">Сторис 2</p><h2>Что взять на консультацию</h2><pre>Паспорт, документы по вашему вопросу, переписку и ответы из организаций, если они есть. И список того, что хотите узнать.</pre><button type="button" data-c>Скопировать</button></section><section><p class="where">Сторис 3</p><h2>Запись</h2><pre>Запишитесь на консультацию: +7 978 591-88-99. Симферополь, ул. Гагарина, 20А.
+Стикер-ссылка: https://murzzsite.github.io/mirov-yuristy/</pre><button type="button" data-c>Скопировать</button></section><section><p class="where">Прошлым клиентам</p><h2>Поздравление</h2><pre>С наступающим Новым годом! Это «Юристы Миров». Спасибо, что обращались к нам. Желаем спокойного года и понятных решений. Если появится новый вопрос, звоните: +7 978 591-88-99</pre><button type="button" data-c>Скопировать</button></section><section><p class="where">Тем, кто обращался, но не заключил договор</p><h2>Мягкое напоминание</h2><pre>Здравствуйте! Это «Юристы Миров». Вы обращались к нам с вопросом. Если он ещё не решён, напишите или позвоните: посмотрим, не подходят ли по нему сроки. +7 978 591-88-99</pre><button type="button" data-c>Скопировать</button></section>
+<a class="home" href="./materials.html">Все материалы</a>
+</main>
+<script>
+document.querySelectorAll('button[data-c]').forEach(function(b){b.onclick=function(){var t=b.closest('section').querySelector('pre').textContent;navigator.clipboard.writeText(t).then(function(){b.textContent='Скопировано'})}});
+</script></body></html>
